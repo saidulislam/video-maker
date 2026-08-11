@@ -1,0 +1,36 @@
+# Media — kept out of the repo (size + likeness of real people)
+*.mp4
+*.mov
+*.MOV
+*.wav
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.JPEG
+*.webp
+
+# Source material and generated output
+seed-samples/
+assets/
+projects/*/raw/
+projects/*/cuts/
+projects/*/rough/
+projects/*/board/
+projects/*/phase-b*/
+projects/*/trailer-180/
+projects/*/no-guns/raw/
+projects/*/no-guns/cuts/
+projects/*/no-guns/audio/
+
+# Secrets
+.env
+.env.*
+*.key
+credentials*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
